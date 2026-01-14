@@ -1,0 +1,76 @@
+body{
+    background-color: navajowhite;
+}
+#header{
+    background-color: darkslategrey;
+    padding: 1vh;
+    display: flex;
+    align-items: center;
+    border-radius: 2vh;
+    justify-content: space-around;
+}
+a{
+    text-decoration: none;
+    color: grey;
+}
+#hoofd{
+    float: left;
+}
+.projects{
+    background-color: darkslategrey;
+    border-radius: 2vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    height: 26vh;
+
+}
+.title{
+    color: grey;
+}
+#project1, #link1 {
+    float: left;
+    width: 10vh;
+    height: 10vb;
+    display: flex;
+    flex-direction: column;
+}
+#project2, #link2 {
+    float: left;
+    width: 10vh;
+    height: 10vb;
+    display: flex;
+    flex-direction: column;
+}
+#project3, #link3 {
+    float: left;
+    width: 10vh;
+    height: 10vb;
+    display: flex;
+    flex-direction: column;
+}
+#project4, #link4 {
+    float: left;
+    width: 10vh;
+    height: 10vb;
+    display: flex;
+    flex-direction: column;
+}
+.pr1 {
+    border-radius: 2vh;
+    background-color: darkslategrey;
+    color:grey;
+}
+.p{
+    background-color: darkslategrey;
+    border-radius: 5vh;
+}
+#text{
+    color: grey;
+}
+#made{
+    color: #dcc9b4;
+}
+#page{
+    text-align: center;
+}
